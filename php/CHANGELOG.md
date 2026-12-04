@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html). [Versions and releases](../docs/versions.md) says what each
 number means and how the versions of the three implementations relate.
 
+## [1.0.18] - 2026-12-05
+
+### Changed
+
+- Laravel was updated from 13.42.0 to 13.45.0, with the libraries it uses.
+- php-saml, which the SAML sign-in uses, was updated from 4.4.1 to 4.6.0, with the libraries it uses, among them
+  xmlseclibs, from 4.0.1 to 4.0.2, and phpseclib, from 3.0.58 to 3.0.59.
+- firebase/php-jwt was updated from 7.2.1 to 7.2.2.
+
 ## [1.0.17] - 2026-11-18
 
 ### Changed
