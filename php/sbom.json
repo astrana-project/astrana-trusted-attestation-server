@@ -2,10 +2,10 @@
     "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
     "bomFormat": "CycloneDX",
     "specVersion": "1.6",
-    "serialNumber": "urn:uuid:f90c04d6-f8b3-4430-9025-3e047371ae7c",
+    "serialNumber": "urn:uuid:3a6516c2-010c-4407-9ca6-390d835b1b30",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-11-17T22:26:40Z",
+        "timestamp": "2026-12-04T10:15:24Z",
         "tools": [
             {
                 "name": "composer",
@@ -21,10 +21,10 @@
             }
         ],
         "component": {
-            "bom-ref": "astrana/trusted-attestation-server-1.0.17.0",
+            "bom-ref": "astrana/trusted-attestation-server-1.0.18.0",
             "type": "application",
             "name": "trusted-attestation-server",
-            "version": "1.0.17",
+            "version": "1.0.18",
             "group": "astrana",
             "description": "Laravel implementation of Astrana Trusted Attestation Server, one of three held to parity (decision record 5 in docs/adr)",
             "licenses": [
@@ -35,7 +35,7 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/astrana/trusted-attestation-server@1.0.17",
+            "purl": "pkg:composer/astrana/trusted-attestation-server@1.0.18",
             "properties": [
                 {
                     "name": "cdx:composer:package:type",
@@ -384,10 +384,10 @@
             ]
         },
         {
-            "bom-ref": "egulias/email-validator-4.0.4.0",
+            "bom-ref": "egulias/email-validator-4.0.5.0",
             "type": "library",
             "name": "email-validator",
-            "version": "4.0.4",
+            "version": "4.0.5",
             "group": "egulias",
             "description": "A library for validating emails against several RFCs",
             "author": "Eduardo Gulias Davis",
@@ -399,17 +399,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/egulias/email-validator@4.0.4",
+            "purl": "pkg:composer/egulias/email-validator@4.0.5",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/d42c8731f0624ad6bdc8d3e5e9a4524f68801cfa",
-                    "comment": "dist reference: d42c8731f0624ad6bdc8d3e5e9a4524f68801cfa"
+                    "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/9bef884e12278a7b89b64adbfb9379c021d3c102",
+                    "comment": "dist reference: 9bef884e12278a7b89b64adbfb9379c021d3c102"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/egulias/EmailValidator.git",
-                    "comment": "source reference: d42c8731f0624ad6bdc8d3e5e9a4524f68801cfa"
+                    "comment": "source reference: 9bef884e12278a7b89b64adbfb9379c021d3c102"
                 },
                 {
                     "type": "website",
@@ -423,18 +423,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/egulias/EmailValidator/tree/4.0.4",
+                    "url": "https://github.com/egulias/EmailValidator/tree/4.0.5",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "d42c8731f0624ad6bdc8d3e5e9a4524f68801cfa"
+                    "value": "9bef884e12278a7b89b64adbfb9379c021d3c102"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "d42c8731f0624ad6bdc8d3e5e9a4524f68801cfa"
+                    "value": "9bef884e12278a7b89b64adbfb9379c021d3c102"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -443,10 +443,10 @@
             ]
         },
         {
-            "bom-ref": "firebase/php-jwt-7.2.1.0",
+            "bom-ref": "firebase/php-jwt-7.2.2.0",
             "type": "library",
             "name": "php-jwt",
-            "version": "v7.2.1",
+            "version": "v7.2.2",
             "group": "firebase",
             "description": "A simple library to encode and decode JSON Web Tokens (JWT) in PHP. Should conform to the current spec.",
             "author": "Neuman Vong, Anant Narayanan",
@@ -458,17 +458,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/firebase/php-jwt@v7.2.1",
+            "purl": "pkg:composer/firebase/php-jwt@v7.2.2",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/0501f5729b9e2448516674aff07c7d1727869b8e",
-                    "comment": "dist reference: 0501f5729b9e2448516674aff07c7d1727869b8e"
+                    "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/99efeb17d6def8c0295777f2d45b07ff4fdb4e40",
+                    "comment": "dist reference: 99efeb17d6def8c0295777f2d45b07ff4fdb4e40"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/googleapis/php-jwt.git",
-                    "comment": "source reference: 0501f5729b9e2448516674aff07c7d1727869b8e"
+                    "comment": "source reference: 99efeb17d6def8c0295777f2d45b07ff4fdb4e40"
                 },
                 {
                     "type": "website",
@@ -482,18 +482,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/googleapis/php-jwt/tree/v7.2.1",
+                    "url": "https://github.com/googleapis/php-jwt/tree/v7.2.2",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "0501f5729b9e2448516674aff07c7d1727869b8e"
+                    "value": "99efeb17d6def8c0295777f2d45b07ff4fdb4e40"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "0501f5729b9e2448516674aff07c7d1727869b8e"
+                    "value": "99efeb17d6def8c0295777f2d45b07ff4fdb4e40"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -615,10 +615,10 @@
             ]
         },
         {
-            "bom-ref": "guzzlehttp/guzzle-8.5.1.0",
+            "bom-ref": "guzzlehttp/guzzle-8.6.2.0",
             "type": "library",
             "name": "guzzle",
-            "version": "8.5.1",
+            "version": "8.6.2",
             "group": "guzzlehttp",
             "description": "Guzzle is a PHP HTTP client library",
             "author": "Graham Campbell, Michael Dowling, Jeremy Lindblom, George Mponos, Tobias Nyholm, M\u00e1rk S\u00e1gi-Kaz\u00e1r, Tobias Schultze",
@@ -630,17 +630,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/guzzlehttp/guzzle@8.5.1",
+            "purl": "pkg:composer/guzzlehttp/guzzle@8.6.2",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/guzzle/guzzle/zipball/5509cc8494c9016a08801cd328e0559bf356852e",
-                    "comment": "dist reference: 5509cc8494c9016a08801cd328e0559bf356852e"
+                    "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                    "comment": "dist reference: d55f64afcb060d98a911f6c078e87059092f2aea"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/guzzle/guzzle.git",
-                    "comment": "source reference: 5509cc8494c9016a08801cd328e0559bf356852e"
+                    "comment": "source reference: d55f64afcb060d98a911f6c078e87059092f2aea"
                 },
                 {
                     "type": "issue-tracker",
@@ -649,18 +649,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/guzzle/guzzle/tree/8.5.1",
+                    "url": "https://github.com/guzzle/guzzle/tree/8.6.2",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "5509cc8494c9016a08801cd328e0559bf356852e"
+                    "value": "d55f64afcb060d98a911f6c078e87059092f2aea"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "5509cc8494c9016a08801cd328e0559bf356852e"
+                    "value": "d55f64afcb060d98a911f6c078e87059092f2aea"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -669,10 +669,10 @@
             ]
         },
         {
-            "bom-ref": "guzzlehttp/promises-3.1.0.0",
+            "bom-ref": "guzzlehttp/promises-3.2.0.0",
             "type": "library",
             "name": "promises",
-            "version": "3.1.0",
+            "version": "3.2.0",
             "group": "guzzlehttp",
             "description": "Guzzle promises library",
             "author": "Graham Campbell, Michael Dowling, Tobias Nyholm, Tobias Schultze",
@@ -684,17 +684,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/guzzlehttp/promises@3.1.0",
+            "purl": "pkg:composer/guzzlehttp/promises@3.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/guzzle/promises/zipball/094d0ec418eb3b1411ea271a180ec95cae6ae933",
-                    "comment": "dist reference: 094d0ec418eb3b1411ea271a180ec95cae6ae933"
+                    "url": "https://api.github.com/repos/guzzle/promises/zipball/a201cc78db93065f891278f86eaeaa1c97c5a158",
+                    "comment": "dist reference: a201cc78db93065f891278f86eaeaa1c97c5a158"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/guzzle/promises.git",
-                    "comment": "source reference: 094d0ec418eb3b1411ea271a180ec95cae6ae933"
+                    "comment": "source reference: a201cc78db93065f891278f86eaeaa1c97c5a158"
                 },
                 {
                     "type": "issue-tracker",
@@ -703,18 +703,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/guzzle/promises/tree/3.1.0",
+                    "url": "https://github.com/guzzle/promises/tree/3.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "094d0ec418eb3b1411ea271a180ec95cae6ae933"
+                    "value": "a201cc78db93065f891278f86eaeaa1c97c5a158"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "094d0ec418eb3b1411ea271a180ec95cae6ae933"
+                    "value": "a201cc78db93065f891278f86eaeaa1c97c5a158"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -723,10 +723,10 @@
             ]
         },
         {
-            "bom-ref": "guzzlehttp/psr7-3.4.0.0",
+            "bom-ref": "guzzlehttp/psr7-3.6.0.0",
             "type": "library",
             "name": "psr7",
-            "version": "3.4.0",
+            "version": "3.6.0",
             "group": "guzzlehttp",
             "description": "PSR-7 message implementation that also provides common utility methods",
             "author": "Graham Campbell, Michael Dowling, George Mponos, Tobias Nyholm, M\u00e1rk S\u00e1gi-Kaz\u00e1r, Tobias Schultze, M\u00e1rk S\u00e1gi-Kaz\u00e1r",
@@ -738,17 +738,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/guzzlehttp/psr7@3.4.0",
+            "purl": "pkg:composer/guzzlehttp/psr7@3.6.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/guzzle/psr7/zipball/180bd6fcebd1dc289cbec5c576135f4b6f576e02",
-                    "comment": "dist reference: 180bd6fcebd1dc289cbec5c576135f4b6f576e02"
+                    "url": "https://api.github.com/repos/guzzle/psr7/zipball/1fa0f8319c046b7dec80030460254283d851388e",
+                    "comment": "dist reference: 1fa0f8319c046b7dec80030460254283d851388e"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/guzzle/psr7.git",
-                    "comment": "source reference: 180bd6fcebd1dc289cbec5c576135f4b6f576e02"
+                    "comment": "source reference: 1fa0f8319c046b7dec80030460254283d851388e"
                 },
                 {
                     "type": "issue-tracker",
@@ -757,18 +757,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/guzzle/psr7/tree/3.4.0",
+                    "url": "https://github.com/guzzle/psr7/tree/3.6.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "180bd6fcebd1dc289cbec5c576135f4b6f576e02"
+                    "value": "1fa0f8319c046b7dec80030460254283d851388e"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "180bd6fcebd1dc289cbec5c576135f4b6f576e02"
+                    "value": "1fa0f8319c046b7dec80030460254283d851388e"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -831,10 +831,10 @@
             ]
         },
         {
-            "bom-ref": "laravel/framework-13.42.0.0",
+            "bom-ref": "laravel/framework-13.45.0.0",
             "type": "library",
             "name": "framework",
-            "version": "v13.42.0",
+            "version": "v13.45.0",
             "group": "laravel",
             "description": "The Laravel Framework.",
             "author": "Taylor Otwell",
@@ -846,17 +846,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/laravel/framework@v13.42.0",
+            "purl": "pkg:composer/laravel/framework@v13.45.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/laravel/framework/zipball/f5c01f6b63803f16f38ebb31622c4fea412bd022",
-                    "comment": "dist reference: f5c01f6b63803f16f38ebb31622c4fea412bd022"
+                    "url": "https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
+                    "comment": "dist reference: d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/laravel/framework.git",
-                    "comment": "source reference: f5c01f6b63803f16f38ebb31622c4fea412bd022"
+                    "comment": "source reference: d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
                 },
                 {
                     "type": "website",
@@ -877,11 +877,11 @@
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "f5c01f6b63803f16f38ebb31622c4fea412bd022"
+                    "value": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "f5c01f6b63803f16f38ebb31622c4fea412bd022"
+                    "value": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -890,10 +890,10 @@
             ]
         },
         {
-            "bom-ref": "laravel/prompts-0.3.27.0",
+            "bom-ref": "laravel/prompts-0.3.28.0",
             "type": "library",
             "name": "prompts",
-            "version": "v0.3.27",
+            "version": "v0.3.28",
             "group": "laravel",
             "description": "Add beautiful and user-friendly forms to your command-line applications.",
             "licenses": [
@@ -904,32 +904,32 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/laravel/prompts@v0.3.27",
+            "purl": "pkg:composer/laravel/prompts@v0.3.28",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/laravel/prompts/zipball/abdfc75a1ae6c6f21522daed50da7124cbff09d2",
-                    "comment": "dist reference: abdfc75a1ae6c6f21522daed50da7124cbff09d2"
+                    "url": "https://api.github.com/repos/laravel/prompts/zipball/72247703c4d4ac1d6122955c90433aa9429bd236",
+                    "comment": "dist reference: 72247703c4d4ac1d6122955c90433aa9429bd236"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/laravel/prompts.git",
-                    "comment": "source reference: abdfc75a1ae6c6f21522daed50da7124cbff09d2"
+                    "comment": "source reference: 72247703c4d4ac1d6122955c90433aa9429bd236"
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/laravel/prompts/tree/v0.3.27",
+                    "url": "https://github.com/laravel/prompts/tree/v0.3.28",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "abdfc75a1ae6c6f21522daed50da7124cbff09d2"
+                    "value": "72247703c4d4ac1d6122955c90433aa9429bd236"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "abdfc75a1ae6c6f21522daed50da7124cbff09d2"
+                    "value": "72247703c4d4ac1d6122955c90433aa9429bd236"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -992,10 +992,10 @@
             ]
         },
         {
-            "bom-ref": "league/commonmark-2.10.7.0",
+            "bom-ref": "league/commonmark-2.10.11.0",
             "type": "library",
             "name": "commonmark",
-            "version": "2.10.7",
+            "version": "2.10.11",
             "group": "league",
             "description": "Highly-extensible PHP Markdown parser which fully supports the CommonMark spec and GitHub-Flavored Markdown (GFM)",
             "author": "Colin O'Dell",
@@ -1007,17 +1007,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/league/commonmark@2.10.7",
+            "purl": "pkg:composer/league/commonmark@2.10.11",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/8eb53e906fd60c67038d22f1f1cab420ed58b8be",
-                    "comment": "dist reference: 8eb53e906fd60c67038d22f1f1cab420ed58b8be"
+                    "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                    "comment": "dist reference: 6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/thephpleague/commonmark.git",
-                    "comment": "source reference: 8eb53e906fd60c67038d22f1f1cab420ed58b8be"
+                    "comment": "source reference: 6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
                 },
                 {
                     "type": "website",
@@ -1053,11 +1053,11 @@
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "8eb53e906fd60c67038d22f1f1cab420ed58b8be"
+                    "value": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "8eb53e906fd60c67038d22f1f1cab420ed58b8be"
+                    "value": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -1292,10 +1292,10 @@
             ]
         },
         {
-            "bom-ref": "league/uri-7.10.0.0",
+            "bom-ref": "league/uri-7.10.1.0",
             "type": "library",
             "name": "uri",
-            "version": "7.10.0",
+            "version": "7.10.1",
             "group": "league",
             "description": "URI manipulation library",
             "author": "Ignace Nyamagana Butera",
@@ -1307,17 +1307,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/league/uri@7.10.0",
+            "purl": "pkg:composer/league/uri@7.10.1",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/thephpleague/uri/zipball/be89e2382e37acdef232259071ade5180821397b",
-                    "comment": "dist reference: be89e2382e37acdef232259071ade5180821397b"
+                    "url": "https://api.github.com/repos/thephpleague/uri/zipball/c376d3a2e99e6dee74708116fa8424dbec77021b",
+                    "comment": "dist reference: c376d3a2e99e6dee74708116fa8424dbec77021b"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/thephpleague/uri.git",
-                    "comment": "source reference: be89e2382e37acdef232259071ade5180821397b"
+                    "comment": "source reference: c376d3a2e99e6dee74708116fa8424dbec77021b"
                 },
                 {
                     "type": "website",
@@ -1341,18 +1341,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/thephpleague/uri/tree/7.10.0",
+                    "url": "https://github.com/thephpleague/uri/tree/7.10.1",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "be89e2382e37acdef232259071ade5180821397b"
+                    "value": "c376d3a2e99e6dee74708116fa8424dbec77021b"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "be89e2382e37acdef232259071ade5180821397b"
+                    "value": "c376d3a2e99e6dee74708116fa8424dbec77021b"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -1361,10 +1361,10 @@
             ]
         },
         {
-            "bom-ref": "league/uri-interfaces-7.10.0.0",
+            "bom-ref": "league/uri-interfaces-7.10.1.0",
             "type": "library",
             "name": "uri-interfaces",
-            "version": "7.10.0",
+            "version": "7.10.1",
             "group": "league",
             "description": "Common tools for parsing and resolving RFC3987/RFC3986 URI",
             "author": "Ignace Nyamagana Butera",
@@ -1376,17 +1376,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/league/uri-interfaces@7.10.0",
+            "purl": "pkg:composer/league/uri-interfaces@7.10.1",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/thephpleague/uri-interfaces/zipball/ea66240cff4ae9a56ce85d577a04d038b771e51c",
-                    "comment": "dist reference: ea66240cff4ae9a56ce85d577a04d038b771e51c"
+                    "url": "https://api.github.com/repos/thephpleague/uri-interfaces/zipball/fc6586f439980add067357477e4f6d7be4209ab0",
+                    "comment": "dist reference: fc6586f439980add067357477e4f6d7be4209ab0"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/thephpleague/uri-interfaces.git",
-                    "comment": "source reference: ea66240cff4ae9a56ce85d577a04d038b771e51c"
+                    "comment": "source reference: fc6586f439980add067357477e4f6d7be4209ab0"
                 },
                 {
                     "type": "website",
@@ -1410,18 +1410,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/thephpleague/uri-interfaces/tree/7.10.0",
+                    "url": "https://github.com/thephpleague/uri-interfaces/tree/7.10.1",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "ea66240cff4ae9a56ce85d577a04d038b771e51c"
+                    "value": "fc6586f439980add067357477e4f6d7be4209ab0"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "ea66240cff4ae9a56ce85d577a04d038b771e51c"
+                    "value": "fc6586f439980add067357477e4f6d7be4209ab0"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -1489,10 +1489,10 @@
             ]
         },
         {
-            "bom-ref": "nesbot/carbon-3.15.1.0",
+            "bom-ref": "nesbot/carbon-3.15.2.0",
             "type": "library",
             "name": "carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "group": "nesbot",
             "description": "An API extension for DateTime that supports 281 different languages.",
             "author": "Brian Nesbitt, kylekatarnls",
@@ -1504,17 +1504,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/nesbot/carbon@3.15.1",
+            "purl": "pkg:composer/nesbot/carbon@3.15.2",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                    "comment": "dist reference: ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                    "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                    "comment": "dist reference: 43b160763c066ffa86450b215fde6253e5c866b1"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/CarbonPHP/carbon.git",
-                    "comment": "source reference: ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                    "comment": "source reference: 43b160763c066ffa86450b215fde6253e5c866b1"
                 },
                 {
                     "type": "website",
@@ -1540,11 +1540,11 @@
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                    "value": "43b160763c066ffa86450b215fde6253e5c866b1"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                    "value": "43b160763c066ffa86450b215fde6253e5c866b1"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -1749,10 +1749,10 @@
             ]
         },
         {
-            "bom-ref": "onelogin/php-saml-4.4.1.0",
+            "bom-ref": "onelogin/php-saml-4.6.0.0",
             "type": "library",
             "name": "php-saml",
-            "version": "4.4.1",
+            "version": "4.6.0",
             "group": "onelogin",
             "description": "PHP SAML Toolkit",
             "licenses": [
@@ -1763,17 +1763,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/onelogin/php-saml@4.4.1",
+            "purl": "pkg:composer/onelogin/php-saml@4.6.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/SAML-Toolkits/php-saml/zipball/68008d28359928b16a4953c2dda19400ce2d0654",
-                    "comment": "dist reference: 68008d28359928b16a4953c2dda19400ce2d0654"
+                    "url": "https://api.github.com/repos/SAML-Toolkits/php-saml/zipball/f4f2230237ef62c525f750f2ef7af48d58c2147a",
+                    "comment": "dist reference: f4f2230237ef62c525f750f2ef7af48d58c2147a"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/SAML-Toolkits/php-saml.git",
-                    "comment": "source reference: 68008d28359928b16a4953c2dda19400ce2d0654"
+                    "comment": "source reference: f4f2230237ef62c525f750f2ef7af48d58c2147a"
                 },
                 {
                     "type": "website",
@@ -1799,11 +1799,11 @@
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "68008d28359928b16a4953c2dda19400ce2d0654"
+                    "value": "f4f2230237ef62c525f750f2ef7af48d58c2147a"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "68008d28359928b16a4953c2dda19400ce2d0654"
+                    "value": "f4f2230237ef62c525f750f2ef7af48d58c2147a"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -1812,10 +1812,10 @@
             ]
         },
         {
-            "bom-ref": "paragonie/constant_time_encoding-3.1.4.0",
+            "bom-ref": "paragonie/constant_time_encoding-3.1.5.0",
             "type": "library",
             "name": "constant_time_encoding",
-            "version": "v3.1.4",
+            "version": "v3.1.5",
             "group": "paragonie",
             "description": "Constant-time Implementations of RFC 4648 Encoding (Base-64, Base-32, Base-16)",
             "author": "Paragon Initiative Enterprises, Steve 'Sc00bz' Thomas",
@@ -1827,17 +1827,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/paragonie/constant_time_encoding@v3.1.4",
+            "purl": "pkg:composer/paragonie/constant_time_encoding@v3.1.5",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/paragonie/constant_time_encoding/zipball/5efef6e6cb43e088ccab7d0c1e2f2ab25b9e8b54",
-                    "comment": "dist reference: 5efef6e6cb43e088ccab7d0c1e2f2ab25b9e8b54"
+                    "url": "https://api.github.com/repos/paragonie/constant_time_encoding/zipball/ceed38ba49d98b85808edfc4f04750ff61eb9739",
+                    "comment": "dist reference: ceed38ba49d98b85808edfc4f04750ff61eb9739"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/paragonie/constant_time_encoding.git",
-                    "comment": "source reference: 5efef6e6cb43e088ccab7d0c1e2f2ab25b9e8b54"
+                    "comment": "source reference: ceed38ba49d98b85808edfc4f04750ff61eb9739"
                 },
                 {
                     "type": "other",
@@ -1858,11 +1858,11 @@
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "5efef6e6cb43e088ccab7d0c1e2f2ab25b9e8b54"
+                    "value": "ceed38ba49d98b85808edfc4f04750ff61eb9739"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "5efef6e6cb43e088ccab7d0c1e2f2ab25b9e8b54"
+                    "value": "ceed38ba49d98b85808edfc4f04750ff61eb9739"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -1984,10 +1984,10 @@
             ]
         },
         {
-            "bom-ref": "phpseclib/phpseclib-3.0.58.0",
+            "bom-ref": "phpseclib/phpseclib-3.0.59.0",
             "type": "library",
             "name": "phpseclib",
-            "version": "3.0.58",
+            "version": "3.0.59",
             "group": "phpseclib",
             "description": "PHP Secure Communications Library - Pure-PHP implementations of RSA, AES, SSH2, SFTP, X.509 etc.",
             "author": "Jim Wigginton, Patrick Monnerat, Andreas Fischer, Hans-J\u00fcrgen Petrich, Graham Campbell",
@@ -1999,17 +1999,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/phpseclib/phpseclib@3.0.58",
+            "purl": "pkg:composer/phpseclib/phpseclib@3.0.59",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/phpseclib/phpseclib/zipball/91f3a6436bb84040ac0cf49e761977f17d16a39b",
-                    "comment": "dist reference: 91f3a6436bb84040ac0cf49e761977f17d16a39b"
+                    "url": "https://api.github.com/repos/phpseclib/phpseclib/zipball/527959f6f26591d532c07cf1c426585ef7279fa9",
+                    "comment": "dist reference: 527959f6f26591d532c07cf1c426585ef7279fa9"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/phpseclib/phpseclib.git",
-                    "comment": "source reference: 91f3a6436bb84040ac0cf49e761977f17d16a39b"
+                    "comment": "source reference: 527959f6f26591d532c07cf1c426585ef7279fa9"
                 },
                 {
                     "type": "website",
@@ -2023,18 +2023,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/phpseclib/phpseclib/tree/3.0.58",
+                    "url": "https://github.com/phpseclib/phpseclib/tree/3.0.59",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "91f3a6436bb84040ac0cf49e761977f17d16a39b"
+                    "value": "527959f6f26591d532c07cf1c426585ef7279fa9"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "91f3a6436bb84040ac0cf49e761977f17d16a39b"
+                    "value": "527959f6f26591d532c07cf1c426585ef7279fa9"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -2582,10 +2582,10 @@
             ]
         },
         {
-            "bom-ref": "robrichards/xmlseclibs-4.0.1.0",
+            "bom-ref": "robrichards/xmlseclibs-4.0.2.0",
             "type": "library",
             "name": "xmlseclibs",
-            "version": "4.0.1",
+            "version": "4.0.2",
             "group": "robrichards",
             "description": "A PHP library for XML Security",
             "licenses": [
@@ -2596,17 +2596,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/robrichards/xmlseclibs@4.0.1",
+            "purl": "pkg:composer/robrichards/xmlseclibs@4.0.2",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/robrichards/xmlseclibs/zipball/3d910b23ac1f566c2fa48abf795d710f78a3b770",
-                    "comment": "dist reference: 3d910b23ac1f566c2fa48abf795d710f78a3b770"
+                    "url": "https://api.github.com/repos/robrichards/xmlseclibs/zipball/a8c54900b91d9cd6569b0c87a8f3809bec6d8170",
+                    "comment": "dist reference: a8c54900b91d9cd6569b0c87a8f3809bec6d8170"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/robrichards/xmlseclibs.git",
-                    "comment": "source reference: 3d910b23ac1f566c2fa48abf795d710f78a3b770"
+                    "comment": "source reference: a8c54900b91d9cd6569b0c87a8f3809bec6d8170"
                 },
                 {
                     "type": "website",
@@ -2620,18 +2620,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/robrichards/xmlseclibs/tree/4.0.1",
+                    "url": "https://github.com/robrichards/xmlseclibs/tree/4.0.2",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "3d910b23ac1f566c2fa48abf795d710f78a3b770"
+                    "value": "a8c54900b91d9cd6569b0c87a8f3809bec6d8170"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "3d910b23ac1f566c2fa48abf795d710f78a3b770"
+                    "value": "a8c54900b91d9cd6569b0c87a8f3809bec6d8170"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -2640,10 +2640,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/clock-8.1.9.0",
+            "bom-ref": "symfony/clock-8.2.0.0",
             "type": "library",
             "name": "clock",
-            "version": "v8.1.9",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Decouples applications from the system clock",
             "author": "Nicolas Grekas, Symfony Community",
@@ -2655,17 +2655,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/clock@v8.1.9",
+            "purl": "pkg:composer/symfony/clock@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/clock/zipball/945ea3b64d6da9c1c2c354fe5c07b27455df6442",
-                    "comment": "dist reference: 945ea3b64d6da9c1c2c354fe5c07b27455df6442"
+                    "url": "https://api.github.com/repos/symfony/clock/zipball/7e6b34563da2870b8041066a12f21e2f69101458",
+                    "comment": "dist reference: 7e6b34563da2870b8041066a12f21e2f69101458"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/clock.git",
-                    "comment": "source reference: 945ea3b64d6da9c1c2c354fe5c07b27455df6442"
+                    "comment": "source reference: 7e6b34563da2870b8041066a12f21e2f69101458"
                 },
                 {
                     "type": "website",
@@ -2674,18 +2674,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/clock/tree/v8.1.9",
+                    "url": "https://github.com/symfony/clock/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "945ea3b64d6da9c1c2c354fe5c07b27455df6442"
+                    "value": "7e6b34563da2870b8041066a12f21e2f69101458"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "945ea3b64d6da9c1c2c354fe5c07b27455df6442"
+                    "value": "7e6b34563da2870b8041066a12f21e2f69101458"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -2694,10 +2694,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/console-8.1.11.0",
+            "bom-ref": "symfony/console-8.2.0.0",
             "type": "library",
             "name": "console",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Eases the creation of beautiful and testable command line interfaces",
             "author": "Fabien Potencier, Symfony Community",
@@ -2709,17 +2709,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/console@v8.1.11",
+            "purl": "pkg:composer/symfony/console@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/console/zipball/5a315b092b81f3e920e9daea1a2ae4c66ed298b9",
-                    "comment": "dist reference: 5a315b092b81f3e920e9daea1a2ae4c66ed298b9"
+                    "url": "https://api.github.com/repos/symfony/console/zipball/ea1860277087a43c75a02591d71a5a217682f494",
+                    "comment": "dist reference: ea1860277087a43c75a02591d71a5a217682f494"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/console.git",
-                    "comment": "source reference: 5a315b092b81f3e920e9daea1a2ae4c66ed298b9"
+                    "comment": "source reference: ea1860277087a43c75a02591d71a5a217682f494"
                 },
                 {
                     "type": "website",
@@ -2728,18 +2728,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/console/tree/v8.1.11",
+                    "url": "https://github.com/symfony/console/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "5a315b092b81f3e920e9daea1a2ae4c66ed298b9"
+                    "value": "ea1860277087a43c75a02591d71a5a217682f494"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "5a315b092b81f3e920e9daea1a2ae4c66ed298b9"
+                    "value": "ea1860277087a43c75a02591d71a5a217682f494"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -2748,10 +2748,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/css-selector-8.1.10.0",
+            "bom-ref": "symfony/css-selector-8.2.0.0",
             "type": "library",
             "name": "css-selector",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Converts CSS selectors to XPath expressions",
             "author": "Fabien Potencier, Jean-Fran\u00e7ois Simon, Symfony Community",
@@ -2763,7 +2763,7 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/css-selector@v8.1.10",
+            "purl": "pkg:composer/symfony/css-selector@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
@@ -2782,7 +2782,7 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/css-selector/tree/v8.1.10",
+                    "url": "https://github.com/symfony/css-selector/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
@@ -2856,10 +2856,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/error-handler-8.1.10.0",
+            "bom-ref": "symfony/error-handler-8.2.0.0",
             "type": "library",
             "name": "error-handler",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides tools to manage errors and ease debugging PHP code",
             "author": "Fabien Potencier, Symfony Community",
@@ -2871,17 +2871,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/error-handler@v8.1.10",
+            "purl": "pkg:composer/symfony/error-handler@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/error-handler/zipball/84c6d73f990ae22dbd45625c056d7ff99ca6810d",
-                    "comment": "dist reference: 84c6d73f990ae22dbd45625c056d7ff99ca6810d"
+                    "url": "https://api.github.com/repos/symfony/error-handler/zipball/ea571e24449e210a6b1f0d292f8374c95f63731f",
+                    "comment": "dist reference: ea571e24449e210a6b1f0d292f8374c95f63731f"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/error-handler.git",
-                    "comment": "source reference: 84c6d73f990ae22dbd45625c056d7ff99ca6810d"
+                    "comment": "source reference: ea571e24449e210a6b1f0d292f8374c95f63731f"
                 },
                 {
                     "type": "website",
@@ -2890,18 +2890,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/error-handler/tree/v8.1.10",
+                    "url": "https://github.com/symfony/error-handler/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "84c6d73f990ae22dbd45625c056d7ff99ca6810d"
+                    "value": "ea571e24449e210a6b1f0d292f8374c95f63731f"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "84c6d73f990ae22dbd45625c056d7ff99ca6810d"
+                    "value": "ea571e24449e210a6b1f0d292f8374c95f63731f"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -2910,10 +2910,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/event-dispatcher-8.1.5.0",
+            "bom-ref": "symfony/event-dispatcher-8.2.0.0",
             "type": "library",
             "name": "event-dispatcher",
-            "version": "v8.1.5",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides tools that allow your application components to communicate with each other by dispatching events and listening to them",
             "author": "Fabien Potencier, Symfony Community",
@@ -2925,17 +2925,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/event-dispatcher@v8.1.5",
+            "purl": "pkg:composer/symfony/event-dispatcher@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/event-dispatcher/zipball/7458da64220376b2e0dc2d8451bf43382c1ad297",
-                    "comment": "dist reference: 7458da64220376b2e0dc2d8451bf43382c1ad297"
+                    "url": "https://api.github.com/repos/symfony/event-dispatcher/zipball/b18c4241475a44e262ceee9066eac8927324a64c",
+                    "comment": "dist reference: b18c4241475a44e262ceee9066eac8927324a64c"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/event-dispatcher.git",
-                    "comment": "source reference: 7458da64220376b2e0dc2d8451bf43382c1ad297"
+                    "comment": "source reference: b18c4241475a44e262ceee9066eac8927324a64c"
                 },
                 {
                     "type": "website",
@@ -2944,18 +2944,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/event-dispatcher/tree/v8.1.5",
+                    "url": "https://github.com/symfony/event-dispatcher/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "7458da64220376b2e0dc2d8451bf43382c1ad297"
+                    "value": "b18c4241475a44e262ceee9066eac8927324a64c"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "7458da64220376b2e0dc2d8451bf43382c1ad297"
+                    "value": "b18c4241475a44e262ceee9066eac8927324a64c"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3018,10 +3018,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/finder-8.1.11.0",
+            "bom-ref": "symfony/finder-8.2.0.0",
             "type": "library",
             "name": "finder",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Finds files and directories via an intuitive fluent interface",
             "author": "Fabien Potencier, Symfony Community",
@@ -3033,17 +3033,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/finder@v8.1.11",
+            "purl": "pkg:composer/symfony/finder@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/finder/zipball/a2902e479ba5691d20d51d100a715ea19ad2c837",
-                    "comment": "dist reference: a2902e479ba5691d20d51d100a715ea19ad2c837"
+                    "url": "https://api.github.com/repos/symfony/finder/zipball/79610bbc37de349047f9a85676f6aa5ce4308e51",
+                    "comment": "dist reference: 79610bbc37de349047f9a85676f6aa5ce4308e51"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/finder.git",
-                    "comment": "source reference: a2902e479ba5691d20d51d100a715ea19ad2c837"
+                    "comment": "source reference: 79610bbc37de349047f9a85676f6aa5ce4308e51"
                 },
                 {
                     "type": "website",
@@ -3052,18 +3052,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/finder/tree/v8.1.11",
+                    "url": "https://github.com/symfony/finder/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "a2902e479ba5691d20d51d100a715ea19ad2c837"
+                    "value": "79610bbc37de349047f9a85676f6aa5ce4308e51"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "a2902e479ba5691d20d51d100a715ea19ad2c837"
+                    "value": "79610bbc37de349047f9a85676f6aa5ce4308e51"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3072,10 +3072,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/http-foundation-8.1.11.0",
+            "bom-ref": "symfony/http-foundation-8.2.0.0",
             "type": "library",
             "name": "http-foundation",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Defines an object-oriented layer for the HTTP specification",
             "author": "Fabien Potencier, Symfony Community",
@@ -3087,17 +3087,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/http-foundation@v8.1.11",
+            "purl": "pkg:composer/symfony/http-foundation@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/http-foundation/zipball/30fa3efe6e736b0d06f5331cc6abe813582c0a26",
-                    "comment": "dist reference: 30fa3efe6e736b0d06f5331cc6abe813582c0a26"
+                    "url": "https://api.github.com/repos/symfony/http-foundation/zipball/1685f3e33f16f0114c3232f470da627090d9ce48",
+                    "comment": "dist reference: 1685f3e33f16f0114c3232f470da627090d9ce48"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/http-foundation.git",
-                    "comment": "source reference: 30fa3efe6e736b0d06f5331cc6abe813582c0a26"
+                    "comment": "source reference: 1685f3e33f16f0114c3232f470da627090d9ce48"
                 },
                 {
                     "type": "website",
@@ -3106,18 +3106,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/http-foundation/tree/v8.1.11",
+                    "url": "https://github.com/symfony/http-foundation/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "30fa3efe6e736b0d06f5331cc6abe813582c0a26"
+                    "value": "1685f3e33f16f0114c3232f470da627090d9ce48"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "30fa3efe6e736b0d06f5331cc6abe813582c0a26"
+                    "value": "1685f3e33f16f0114c3232f470da627090d9ce48"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3126,10 +3126,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/http-kernel-8.1.11.0",
+            "bom-ref": "symfony/http-kernel-8.2.0.0",
             "type": "library",
             "name": "http-kernel",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides a structured process for converting a Request into a Response",
             "author": "Fabien Potencier, Symfony Community",
@@ -3141,17 +3141,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/http-kernel@v8.1.11",
+            "purl": "pkg:composer/symfony/http-kernel@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/http-kernel/zipball/460658504e26a2794aa614b4fbe6cf9bac2076fe",
-                    "comment": "dist reference: 460658504e26a2794aa614b4fbe6cf9bac2076fe"
+                    "url": "https://api.github.com/repos/symfony/http-kernel/zipball/76872b19c99773485622d973cfa3c0a9bdf5f847",
+                    "comment": "dist reference: 76872b19c99773485622d973cfa3c0a9bdf5f847"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/http-kernel.git",
-                    "comment": "source reference: 460658504e26a2794aa614b4fbe6cf9bac2076fe"
+                    "comment": "source reference: 76872b19c99773485622d973cfa3c0a9bdf5f847"
                 },
                 {
                     "type": "website",
@@ -3160,18 +3160,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/http-kernel/tree/v8.1.11",
+                    "url": "https://github.com/symfony/http-kernel/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "460658504e26a2794aa614b4fbe6cf9bac2076fe"
+                    "value": "76872b19c99773485622d973cfa3c0a9bdf5f847"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "460658504e26a2794aa614b4fbe6cf9bac2076fe"
+                    "value": "76872b19c99773485622d973cfa3c0a9bdf5f847"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3180,10 +3180,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/mailer-8.1.10.0",
+            "bom-ref": "symfony/mailer-8.2.0.0",
             "type": "library",
             "name": "mailer",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Helps sending emails",
             "author": "Fabien Potencier, Symfony Community",
@@ -3195,17 +3195,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/mailer@v8.1.10",
+            "purl": "pkg:composer/symfony/mailer@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/mailer/zipball/4ba81a8f04fbf0bb1691f7bff760b301f1956fd7",
-                    "comment": "dist reference: 4ba81a8f04fbf0bb1691f7bff760b301f1956fd7"
+                    "url": "https://api.github.com/repos/symfony/mailer/zipball/b328a1749e4842ff2ded121aee5dcc45e5df80b7",
+                    "comment": "dist reference: b328a1749e4842ff2ded121aee5dcc45e5df80b7"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/mailer.git",
-                    "comment": "source reference: 4ba81a8f04fbf0bb1691f7bff760b301f1956fd7"
+                    "comment": "source reference: b328a1749e4842ff2ded121aee5dcc45e5df80b7"
                 },
                 {
                     "type": "website",
@@ -3214,18 +3214,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/mailer/tree/v8.1.10",
+                    "url": "https://github.com/symfony/mailer/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "4ba81a8f04fbf0bb1691f7bff760b301f1956fd7"
+                    "value": "b328a1749e4842ff2ded121aee5dcc45e5df80b7"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "4ba81a8f04fbf0bb1691f7bff760b301f1956fd7"
+                    "value": "b328a1749e4842ff2ded121aee5dcc45e5df80b7"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3234,10 +3234,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/mime-8.1.10.0",
+            "bom-ref": "symfony/mime-8.2.0.0",
             "type": "library",
             "name": "mime",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Allows manipulating MIME messages",
             "author": "Fabien Potencier, Symfony Community",
@@ -3249,17 +3249,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/mime@v8.1.10",
+            "purl": "pkg:composer/symfony/mime@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/mime/zipball/8d1232052c9cdef170ed9608b3147bca4f61ff69",
-                    "comment": "dist reference: 8d1232052c9cdef170ed9608b3147bca4f61ff69"
+                    "url": "https://api.github.com/repos/symfony/mime/zipball/e25af849162db5d5a8cfc54f26c9294546ddef50",
+                    "comment": "dist reference: e25af849162db5d5a8cfc54f26c9294546ddef50"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/mime.git",
-                    "comment": "source reference: 8d1232052c9cdef170ed9608b3147bca4f61ff69"
+                    "comment": "source reference: e25af849162db5d5a8cfc54f26c9294546ddef50"
                 },
                 {
                     "type": "website",
@@ -3268,18 +3268,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/mime/tree/v8.1.10",
+                    "url": "https://github.com/symfony/mime/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "8d1232052c9cdef170ed9608b3147bca4f61ff69"
+                    "value": "e25af849162db5d5a8cfc54f26c9294546ddef50"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "8d1232052c9cdef170ed9608b3147bca4f61ff69"
+                    "value": "e25af849162db5d5a8cfc54f26c9294546ddef50"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3334,6 +3334,60 @@
                 {
                     "name": "cdx:composer:package:sourceReference",
                     "value": "141046a8f9477948ff284fa65be2095baafb94f2"
+                },
+                {
+                    "name": "cdx:composer:package:type",
+                    "value": "library"
+                }
+            ]
+        },
+        {
+            "bom-ref": "symfony/polyfill-deepclone-1.43.2.0",
+            "type": "library",
+            "name": "polyfill-deepclone",
+            "version": "v1.43.2",
+            "group": "symfony",
+            "description": "Symfony polyfill for the deepclone extension",
+            "author": "Nicolas Grekas, Symfony Community",
+            "licenses": [
+                {
+                    "license": {
+                        "id": "MIT",
+                        "acknowledgement": "declared"
+                    }
+                }
+            ],
+            "purl": "pkg:composer/symfony/polyfill-deepclone@v1.43.2",
+            "externalReferences": [
+                {
+                    "type": "distribution",
+                    "url": "https://api.github.com/repos/symfony/polyfill-deepclone/zipball/82274308b59f6e96f53a3fb37fc40877d843e5a5",
+                    "comment": "dist reference: 82274308b59f6e96f53a3fb37fc40877d843e5a5"
+                },
+                {
+                    "type": "vcs",
+                    "url": "https://github.com/symfony/polyfill-deepclone.git",
+                    "comment": "source reference: 82274308b59f6e96f53a3fb37fc40877d843e5a5"
+                },
+                {
+                    "type": "website",
+                    "url": "https://symfony.com",
+                    "comment": "as detected from Composer manifest 'homepage'"
+                },
+                {
+                    "type": "vcs",
+                    "url": "https://github.com/symfony/polyfill-deepclone/tree/v1.43.2",
+                    "comment": "as detected from Composer manifest 'support.source'"
+                }
+            ],
+            "properties": [
+                {
+                    "name": "cdx:composer:package:distReference",
+                    "value": "82274308b59f6e96f53a3fb37fc40877d843e5a5"
+                },
+                {
+                    "name": "cdx:composer:package:sourceReference",
+                    "value": "82274308b59f6e96f53a3fb37fc40877d843e5a5"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3882,64 +3936,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/polyfill-uuid-1.43.0.0",
-            "type": "library",
-            "name": "polyfill-uuid",
-            "version": "v1.43.0",
-            "group": "symfony",
-            "description": "Symfony polyfill for uuid functions",
-            "author": "Gr\u00e9goire Pineau, Symfony Community",
-            "licenses": [
-                {
-                    "license": {
-                        "id": "MIT",
-                        "acknowledgement": "declared"
-                    }
-                }
-            ],
-            "purl": "pkg:composer/symfony/polyfill-uuid@v1.43.0",
-            "externalReferences": [
-                {
-                    "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/polyfill-uuid/zipball/b23ff8245cc5c4479ea2be3d0132d2e6dd433993",
-                    "comment": "dist reference: b23ff8245cc5c4479ea2be3d0132d2e6dd433993"
-                },
-                {
-                    "type": "vcs",
-                    "url": "https://github.com/symfony/polyfill-uuid.git",
-                    "comment": "source reference: b23ff8245cc5c4479ea2be3d0132d2e6dd433993"
-                },
-                {
-                    "type": "website",
-                    "url": "https://symfony.com",
-                    "comment": "as detected from Composer manifest 'homepage'"
-                },
-                {
-                    "type": "vcs",
-                    "url": "https://github.com/symfony/polyfill-uuid/tree/v1.43.0",
-                    "comment": "as detected from Composer manifest 'support.source'"
-                }
-            ],
-            "properties": [
-                {
-                    "name": "cdx:composer:package:distReference",
-                    "value": "b23ff8245cc5c4479ea2be3d0132d2e6dd433993"
-                },
-                {
-                    "name": "cdx:composer:package:sourceReference",
-                    "value": "b23ff8245cc5c4479ea2be3d0132d2e6dd433993"
-                },
-                {
-                    "name": "cdx:composer:package:type",
-                    "value": "library"
-                }
-            ]
-        },
-        {
-            "bom-ref": "symfony/process-8.1.10.0",
+            "bom-ref": "symfony/process-8.2.0.0",
             "type": "library",
             "name": "process",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Executes commands in sub-processes",
             "author": "Fabien Potencier, Symfony Community",
@@ -3951,17 +3951,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/process@v8.1.10",
+            "purl": "pkg:composer/symfony/process@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/process/zipball/08aa69fa0998bb65a089f9e148a2c0f8b391398e",
-                    "comment": "dist reference: 08aa69fa0998bb65a089f9e148a2c0f8b391398e"
+                    "url": "https://api.github.com/repos/symfony/process/zipball/2c176461fd9614ffa1bb292ca7c95205d0e928c9",
+                    "comment": "dist reference: 2c176461fd9614ffa1bb292ca7c95205d0e928c9"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/process.git",
-                    "comment": "source reference: 08aa69fa0998bb65a089f9e148a2c0f8b391398e"
+                    "comment": "source reference: 2c176461fd9614ffa1bb292ca7c95205d0e928c9"
                 },
                 {
                     "type": "website",
@@ -3970,18 +3970,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/process/tree/v8.1.10",
+                    "url": "https://github.com/symfony/process/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "08aa69fa0998bb65a089f9e148a2c0f8b391398e"
+                    "value": "2c176461fd9614ffa1bb292ca7c95205d0e928c9"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "08aa69fa0998bb65a089f9e148a2c0f8b391398e"
+                    "value": "2c176461fd9614ffa1bb292ca7c95205d0e928c9"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -3990,10 +3990,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/routing-8.1.11.0",
+            "bom-ref": "symfony/routing-8.2.0.0",
             "type": "library",
             "name": "routing",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Maps an HTTP request to a set of configuration variables",
             "author": "Fabien Potencier, Symfony Community",
@@ -4005,17 +4005,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/routing@v8.1.11",
+            "purl": "pkg:composer/symfony/routing@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/routing/zipball/f3fefc6cad3748d538be970ca81b71f06d7aa8b3",
-                    "comment": "dist reference: f3fefc6cad3748d538be970ca81b71f06d7aa8b3"
+                    "url": "https://api.github.com/repos/symfony/routing/zipball/8011ee5bd1b7a9236b9f2292ca8e674ab2c8ca0a",
+                    "comment": "dist reference: 8011ee5bd1b7a9236b9f2292ca8e674ab2c8ca0a"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/routing.git",
-                    "comment": "source reference: f3fefc6cad3748d538be970ca81b71f06d7aa8b3"
+                    "comment": "source reference: 8011ee5bd1b7a9236b9f2292ca8e674ab2c8ca0a"
                 },
                 {
                     "type": "website",
@@ -4024,18 +4024,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/routing/tree/v8.1.11",
+                    "url": "https://github.com/symfony/routing/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "f3fefc6cad3748d538be970ca81b71f06d7aa8b3"
+                    "value": "8011ee5bd1b7a9236b9f2292ca8e674ab2c8ca0a"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "f3fefc6cad3748d538be970ca81b71f06d7aa8b3"
+                    "value": "8011ee5bd1b7a9236b9f2292ca8e674ab2c8ca0a"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -4098,10 +4098,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/string-8.1.10.0",
+            "bom-ref": "symfony/string-8.2.0.0",
             "type": "library",
             "name": "string",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides an object-oriented API to strings and deals with bytes, UTF-8 code points and grapheme clusters in a unified way",
             "author": "Nicolas Grekas, Symfony Community",
@@ -4113,17 +4113,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/string@v8.1.10",
+            "purl": "pkg:composer/symfony/string@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/string/zipball/6c6110979c0150393bbb336170e286d51ab4d76c",
-                    "comment": "dist reference: 6c6110979c0150393bbb336170e286d51ab4d76c"
+                    "url": "https://api.github.com/repos/symfony/string/zipball/24a5a339853a0742edfc8a456d55e3314d489555",
+                    "comment": "dist reference: 24a5a339853a0742edfc8a456d55e3314d489555"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/string.git",
-                    "comment": "source reference: 6c6110979c0150393bbb336170e286d51ab4d76c"
+                    "comment": "source reference: 24a5a339853a0742edfc8a456d55e3314d489555"
                 },
                 {
                     "type": "website",
@@ -4132,18 +4132,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/string/tree/v8.1.10",
+                    "url": "https://github.com/symfony/string/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "6c6110979c0150393bbb336170e286d51ab4d76c"
+                    "value": "24a5a339853a0742edfc8a456d55e3314d489555"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "6c6110979c0150393bbb336170e286d51ab4d76c"
+                    "value": "24a5a339853a0742edfc8a456d55e3314d489555"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -4152,10 +4152,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/translation-8.1.11.0",
+            "bom-ref": "symfony/translation-8.2.0.0",
             "type": "library",
             "name": "translation",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides tools to internationalize your application",
             "author": "Fabien Potencier, Symfony Community",
@@ -4167,17 +4167,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/translation@v8.1.11",
+            "purl": "pkg:composer/symfony/translation@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/translation/zipball/d065adf56e5508293e80d7c140b0a9e043b63e9c",
-                    "comment": "dist reference: d065adf56e5508293e80d7c140b0a9e043b63e9c"
+                    "url": "https://api.github.com/repos/symfony/translation/zipball/264c617ec5632d333b0802fa17c3736ecce72125",
+                    "comment": "dist reference: 264c617ec5632d333b0802fa17c3736ecce72125"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/translation.git",
-                    "comment": "source reference: d065adf56e5508293e80d7c140b0a9e043b63e9c"
+                    "comment": "source reference: 264c617ec5632d333b0802fa17c3736ecce72125"
                 },
                 {
                     "type": "website",
@@ -4186,18 +4186,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/translation/tree/v8.1.11",
+                    "url": "https://github.com/symfony/translation/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "d065adf56e5508293e80d7c140b0a9e043b63e9c"
+                    "value": "264c617ec5632d333b0802fa17c3736ecce72125"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "d065adf56e5508293e80d7c140b0a9e043b63e9c"
+                    "value": "264c617ec5632d333b0802fa17c3736ecce72125"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -4260,10 +4260,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/uid-8.1.9.0",
+            "bom-ref": "symfony/uid-8.2.0.0",
             "type": "library",
             "name": "uid",
-            "version": "v8.1.9",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides an object-oriented API to generate and represent UIDs",
             "author": "Gr\u00e9goire Pineau, Nicolas Grekas, Symfony Community",
@@ -4275,17 +4275,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/uid@v8.1.9",
+            "purl": "pkg:composer/symfony/uid@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/uid/zipball/cb487cf30380f0b0b090973bb9c0588193c06685",
-                    "comment": "dist reference: cb487cf30380f0b0b090973bb9c0588193c06685"
+                    "url": "https://api.github.com/repos/symfony/uid/zipball/99e23541e3c9f3ef266be02ff7556671bbdd4544",
+                    "comment": "dist reference: 99e23541e3c9f3ef266be02ff7556671bbdd4544"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/uid.git",
-                    "comment": "source reference: cb487cf30380f0b0b090973bb9c0588193c06685"
+                    "comment": "source reference: 99e23541e3c9f3ef266be02ff7556671bbdd4544"
                 },
                 {
                     "type": "website",
@@ -4294,18 +4294,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/uid/tree/v8.1.9",
+                    "url": "https://github.com/symfony/uid/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "cb487cf30380f0b0b090973bb9c0588193c06685"
+                    "value": "99e23541e3c9f3ef266be02ff7556671bbdd4544"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "cb487cf30380f0b0b090973bb9c0588193c06685"
+                    "value": "99e23541e3c9f3ef266be02ff7556671bbdd4544"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -4314,10 +4314,10 @@
             ]
         },
         {
-            "bom-ref": "symfony/var-dumper-8.1.10.0",
+            "bom-ref": "symfony/var-dumper-8.2.0.0",
             "type": "library",
             "name": "var-dumper",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "group": "symfony",
             "description": "Provides mechanisms for walking through any arbitrary PHP variable",
             "author": "Nicolas Grekas, Symfony Community",
@@ -4329,17 +4329,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/symfony/var-dumper@v8.1.10",
+            "purl": "pkg:composer/symfony/var-dumper@v8.2.0",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/symfony/var-dumper/zipball/3412a5af7d34a19515a77890fc804fe8e50d1a4f",
-                    "comment": "dist reference: 3412a5af7d34a19515a77890fc804fe8e50d1a4f"
+                    "url": "https://api.github.com/repos/symfony/var-dumper/zipball/459bfdcf52cdea470ff75ce9a81b91acf6b90964",
+                    "comment": "dist reference: 459bfdcf52cdea470ff75ce9a81b91acf6b90964"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/symfony/var-dumper.git",
-                    "comment": "source reference: 3412a5af7d34a19515a77890fc804fe8e50d1a4f"
+                    "comment": "source reference: 459bfdcf52cdea470ff75ce9a81b91acf6b90964"
                 },
                 {
                     "type": "website",
@@ -4348,18 +4348,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/symfony/var-dumper/tree/v8.1.10",
+                    "url": "https://github.com/symfony/var-dumper/tree/v8.2.0",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "3412a5af7d34a19515a77890fc804fe8e50d1a4f"
+                    "value": "459bfdcf52cdea470ff75ce9a81b91acf6b90964"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "3412a5af7d34a19515a77890fc804fe8e50d1a4f"
+                    "value": "459bfdcf52cdea470ff75ce9a81b91acf6b90964"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -4427,10 +4427,10 @@
             ]
         },
         {
-            "bom-ref": "vlucas/phpdotenv-5.8.0.0",
+            "bom-ref": "vlucas/phpdotenv-5.8.1.0",
             "type": "library",
             "name": "phpdotenv",
-            "version": "v5.8.0",
+            "version": "v5.8.1",
             "group": "vlucas",
             "description": "Loads environment variables from `.env` to `$_ENV` and `$_SERVER` automagically, and optionally to `getenv()`.",
             "author": "Graham Campbell, Vance Lucas",
@@ -4442,17 +4442,17 @@
                     }
                 }
             ],
-            "purl": "pkg:composer/vlucas/phpdotenv@v5.8.0",
+            "purl": "pkg:composer/vlucas/phpdotenv@v5.8.1",
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/96149103e62ac67e915f6d2ef59b72dee2e011e0",
-                    "comment": "dist reference: 96149103e62ac67e915f6d2ef59b72dee2e011e0"
+                    "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/ba37876e98122ca15151247ce1187d20ee8bf4e0",
+                    "comment": "dist reference: ba37876e98122ca15151247ce1187d20ee8bf4e0"
                 },
                 {
                     "type": "vcs",
                     "url": "https://github.com/phpdotenv/phpdotenv.git",
-                    "comment": "source reference: 96149103e62ac67e915f6d2ef59b72dee2e011e0"
+                    "comment": "source reference: ba37876e98122ca15151247ce1187d20ee8bf4e0"
                 },
                 {
                     "type": "issue-tracker",
@@ -4461,18 +4461,18 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.0",
+                    "url": "https://github.com/phpdotenv/phpdotenv/tree/v5.8.1",
                     "comment": "as detected from Composer manifest 'support.source'"
                 }
             ],
             "properties": [
                 {
                     "name": "cdx:composer:package:distReference",
-                    "value": "96149103e62ac67e915f6d2ef59b72dee2e011e0"
+                    "value": "ba37876e98122ca15151247ce1187d20ee8bf4e0"
                 },
                 {
                     "name": "cdx:composer:package:sourceReference",
-                    "value": "96149103e62ac67e915f6d2ef59b72dee2e011e0"
+                    "value": "ba37876e98122ca15151247ce1187d20ee8bf4e0"
                 },
                 {
                     "name": "cdx:composer:package:type",
@@ -4668,19 +4668,19 @@
             "ref": "dragonmantank/cron-expression-3.6.1.0"
         },
         {
-            "ref": "egulias/email-validator-4.0.4.0",
+            "ref": "egulias/email-validator-4.0.5.0",
             "dependsOn": [
                 "doctrine/lexer-3.0.3.0",
                 "symfony/polyfill-intl-idn-1.43.0.0"
             ]
         },
         {
-            "ref": "firebase/php-jwt-7.2.1.0"
+            "ref": "firebase/php-jwt-7.2.2.0"
         },
         {
             "ref": "fruitcake/php-cors-1.4.0.0",
             "dependsOn": [
-                "symfony/http-foundation-8.1.11.0"
+                "symfony/http-foundation-8.2.0.0"
             ]
         },
         {
@@ -4690,10 +4690,10 @@
             ]
         },
         {
-            "ref": "guzzlehttp/guzzle-8.5.1.0",
+            "ref": "guzzlehttp/guzzle-8.6.2.0",
             "dependsOn": [
-                "guzzlehttp/promises-3.1.0.0",
-                "guzzlehttp/psr7-3.4.0.0",
+                "guzzlehttp/promises-3.2.0.0",
+                "guzzlehttp/psr7-3.6.0.0",
                 "psr/http-client-1.0.3.0",
                 "psr/http-factory-1.1.0.0",
                 "symfony/deprecation-contracts-3.8.1.0",
@@ -4702,13 +4702,13 @@
             ]
         },
         {
-            "ref": "guzzlehttp/promises-3.1.0.0",
+            "ref": "guzzlehttp/promises-3.2.0.0",
             "dependsOn": [
                 "symfony/deprecation-contracts-3.8.1.0"
             ]
         },
         {
-            "ref": "guzzlehttp/psr7-3.4.0.0",
+            "ref": "guzzlehttp/psr7-3.6.0.0",
             "dependsOn": [
                 "psr/http-factory-1.1.0.0",
                 "psr/http-message-2.0.0.0",
@@ -4724,61 +4724,61 @@
             ]
         },
         {
-            "ref": "laravel/framework-13.42.0.0",
+            "ref": "laravel/framework-13.45.0.0",
             "dependsOn": [
                 "brick/math-1.0.0.0",
                 "doctrine/inflector-2.1.1.0",
                 "dragonmantank/cron-expression-3.6.1.0",
-                "egulias/email-validator-4.0.4.0",
+                "egulias/email-validator-4.0.5.0",
                 "fruitcake/php-cors-1.4.0.0",
-                "guzzlehttp/guzzle-8.5.1.0",
-                "guzzlehttp/promises-3.1.0.0",
-                "guzzlehttp/psr7-3.4.0.0",
+                "guzzlehttp/guzzle-8.6.2.0",
+                "guzzlehttp/promises-3.2.0.0",
+                "guzzlehttp/psr7-3.6.0.0",
                 "guzzlehttp/uri-template-2.0.1.0",
-                "laravel/prompts-0.3.27.0",
+                "laravel/prompts-0.3.28.0",
                 "laravel/serializable-closure-2.2.0.0",
-                "league/commonmark-2.10.7.0",
+                "league/commonmark-2.10.11.0",
                 "league/flysystem-3.36.0.0",
                 "league/flysystem-local-3.35.3.0",
-                "league/uri-7.10.0.0",
+                "league/uri-7.10.1.0",
                 "monolog/monolog-3.13.0.0",
-                "nesbot/carbon-3.15.1.0",
+                "nesbot/carbon-3.15.2.0",
                 "nunomaduro/termwind-2.4.1.0",
                 "psr/container-2.0.2.0",
                 "psr/http-message-2.0.0.0",
                 "psr/log-3.0.2.0",
                 "psr/simple-cache-3.0.0.0",
                 "ramsey/uuid-4.10.0.0",
-                "symfony/console-8.1.11.0",
-                "symfony/error-handler-8.1.10.0",
-                "symfony/finder-8.1.11.0",
-                "symfony/http-foundation-8.1.11.0",
-                "symfony/http-kernel-8.1.11.0",
-                "symfony/mailer-8.1.10.0",
-                "symfony/mime-8.1.10.0",
+                "symfony/console-8.2.0.0",
+                "symfony/error-handler-8.2.0.0",
+                "symfony/finder-8.2.0.0",
+                "symfony/http-foundation-8.2.0.0",
+                "symfony/http-kernel-8.2.0.0",
+                "symfony/mailer-8.2.0.0",
+                "symfony/mime-8.2.0.0",
                 "symfony/polyfill-php84-1.43.0.0",
                 "symfony/polyfill-php85-1.44.0.0",
                 "symfony/polyfill-php86-1.43.0.0",
-                "symfony/process-8.1.10.0",
-                "symfony/routing-8.1.11.0",
-                "symfony/uid-8.1.9.0",
-                "symfony/var-dumper-8.1.10.0",
+                "symfony/process-8.2.0.0",
+                "symfony/routing-8.2.0.0",
+                "symfony/uid-8.2.0.0",
+                "symfony/var-dumper-8.2.0.0",
                 "tijsverkoyen/css-to-inline-styles-2.4.0.0",
-                "vlucas/phpdotenv-5.8.0.0",
+                "vlucas/phpdotenv-5.8.1.0",
                 "voku/portable-ascii-2.1.1.0"
             ]
         },
         {
-            "ref": "laravel/prompts-0.3.27.0",
+            "ref": "laravel/prompts-0.3.28.0",
             "dependsOn": [
-                "symfony/console-8.1.11.0"
+                "symfony/console-8.2.0.0"
             ]
         },
         {
             "ref": "laravel/serializable-closure-2.2.0.0"
         },
         {
-            "ref": "league/commonmark-2.10.7.0",
+            "ref": "league/commonmark-2.10.11.0",
             "dependsOn": [
                 "league/config-1.2.0.0",
                 "psr/event-dispatcher-1.0.0.0",
@@ -4811,14 +4811,14 @@
             "ref": "league/mime-type-detection-1.17.0.0"
         },
         {
-            "ref": "league/uri-7.10.0.0",
+            "ref": "league/uri-7.10.1.0",
             "dependsOn": [
-                "league/uri-interfaces-7.10.0.0",
+                "league/uri-interfaces-7.10.1.0",
                 "psr/http-factory-1.1.0.0"
             ]
         },
         {
-            "ref": "league/uri-interfaces-7.10.0.0",
+            "ref": "league/uri-interfaces-7.10.1.0",
             "dependsOn": [
                 "psr/http-message-2.0.0.0"
             ]
@@ -4830,14 +4830,14 @@
             ]
         },
         {
-            "ref": "nesbot/carbon-3.15.1.0",
+            "ref": "nesbot/carbon-3.15.2.0",
             "dependsOn": [
                 "carbonphp/carbon-doctrine-types-3.2.1.0",
                 "psr/clock-1.0.0.0",
-                "symfony/clock-8.1.9.0",
+                "symfony/clock-8.2.0.0",
                 "symfony/polyfill-mbstring-1.43.3.0",
                 "symfony/polyfill-time-1.42.0.0",
-                "symfony/translation-8.1.11.0"
+                "symfony/translation-8.2.0.0"
             ]
         },
         {
@@ -4852,17 +4852,17 @@
         {
             "ref": "nunomaduro/termwind-2.4.1.0",
             "dependsOn": [
-                "symfony/console-8.1.11.0"
+                "symfony/console-8.2.0.0"
             ]
         },
         {
-            "ref": "onelogin/php-saml-4.4.1.0",
+            "ref": "onelogin/php-saml-4.6.0.0",
             "dependsOn": [
-                "robrichards/xmlseclibs-4.0.1.0"
+                "robrichards/xmlseclibs-4.0.2.0"
             ]
         },
         {
-            "ref": "paragonie/constant_time_encoding-3.1.4.0"
+            "ref": "paragonie/constant_time_encoding-3.1.5.0"
         },
         {
             "ref": "paragonie/random_compat-9.99.100.0"
@@ -4871,9 +4871,9 @@
             "ref": "phpoption/phpoption-1.10.0.0"
         },
         {
-            "ref": "phpseclib/phpseclib-3.0.58.0",
+            "ref": "phpseclib/phpseclib-3.0.59.0",
             "dependsOn": [
-                "paragonie/constant_time_encoding-3.1.4.0",
+                "paragonie/constant_time_encoding-3.1.5.0",
                 "paragonie/random_compat-9.99.100.0"
             ]
         },
@@ -4918,43 +4918,43 @@
             ]
         },
         {
-            "ref": "robrichards/xmlseclibs-4.0.1.0",
+            "ref": "robrichards/xmlseclibs-4.0.2.0",
             "dependsOn": [
-                "phpseclib/phpseclib-3.0.58.0"
+                "phpseclib/phpseclib-3.0.59.0"
             ]
         },
         {
-            "ref": "symfony/clock-8.1.9.0",
+            "ref": "symfony/clock-8.2.0.0",
             "dependsOn": [
                 "psr/clock-1.0.0.0"
             ]
         },
         {
-            "ref": "symfony/console-8.1.11.0",
+            "ref": "symfony/console-8.2.0.0",
             "dependsOn": [
                 "symfony/deprecation-contracts-3.8.1.0",
                 "symfony/polyfill-mbstring-1.43.3.0",
                 "symfony/polyfill-php85-1.44.0.0",
                 "symfony/service-contracts-3.8.1.0",
-                "symfony/string-8.1.10.0"
+                "symfony/string-8.2.0.0"
             ]
         },
         {
-            "ref": "symfony/css-selector-8.1.10.0"
+            "ref": "symfony/css-selector-8.2.0.0"
         },
         {
             "ref": "symfony/deprecation-contracts-3.8.1.0"
         },
         {
-            "ref": "symfony/error-handler-8.1.10.0",
+            "ref": "symfony/error-handler-8.2.0.0",
             "dependsOn": [
                 "psr/log-3.0.2.0",
                 "symfony/polyfill-php85-1.44.0.0",
-                "symfony/var-dumper-8.1.10.0"
+                "symfony/var-dumper-8.2.0.0"
             ]
         },
         {
-            "ref": "symfony/event-dispatcher-8.1.5.0",
+            "ref": "symfony/event-dispatcher-8.2.0.0",
             "dependsOn": [
                 "symfony/deprecation-contracts-3.8.1.0",
                 "symfony/event-dispatcher-contracts-3.8.1.0"
@@ -4967,39 +4967,41 @@
             ]
         },
         {
-            "ref": "symfony/finder-8.1.11.0"
+            "ref": "symfony/finder-8.2.0.0"
         },
         {
-            "ref": "symfony/http-foundation-8.1.11.0",
+            "ref": "symfony/http-foundation-8.2.0.0",
             "dependsOn": [
                 "symfony/deprecation-contracts-3.8.1.0",
+                "symfony/polyfill-deepclone-1.43.2.0",
                 "symfony/polyfill-mbstring-1.43.3.0"
             ]
         },
         {
-            "ref": "symfony/http-kernel-8.1.11.0",
+            "ref": "symfony/http-kernel-8.2.0.0",
             "dependsOn": [
                 "psr/log-3.0.2.0",
                 "symfony/deprecation-contracts-3.8.1.0",
-                "symfony/error-handler-8.1.10.0",
-                "symfony/event-dispatcher-8.1.5.0",
-                "symfony/http-foundation-8.1.11.0",
+                "symfony/error-handler-8.2.0.0",
+                "symfony/event-dispatcher-8.2.0.0",
+                "symfony/http-foundation-8.2.0.0",
                 "symfony/polyfill-ctype-1.37.0.0"
             ]
         },
         {
-            "ref": "symfony/mailer-8.1.10.0",
+            "ref": "symfony/mailer-8.2.0.0",
             "dependsOn": [
-                "egulias/email-validator-4.0.4.0",
+                "egulias/email-validator-4.0.5.0",
                 "psr/event-dispatcher-1.0.0.0",
                 "psr/log-3.0.2.0",
-                "symfony/event-dispatcher-8.1.5.0",
-                "symfony/mime-8.1.10.0",
+                "symfony/deprecation-contracts-3.8.1.0",
+                "symfony/event-dispatcher-8.2.0.0",
+                "symfony/mime-8.2.0.0",
                 "symfony/service-contracts-3.8.1.0"
             ]
         },
         {
-            "ref": "symfony/mime-8.1.10.0",
+            "ref": "symfony/mime-8.2.0.0",
             "dependsOn": [
                 "symfony/polyfill-intl-idn-1.43.0.0",
                 "symfony/polyfill-mbstring-1.43.3.0"
@@ -5007,6 +5009,9 @@
         },
         {
             "ref": "symfony/polyfill-ctype-1.37.0.0"
+        },
+        {
+            "ref": "symfony/polyfill-deepclone-1.43.2.0"
         },
         {
             "ref": "symfony/polyfill-intl-grapheme-1.43.3.0"
@@ -5042,13 +5047,10 @@
             "ref": "symfony/polyfill-time-1.42.0.0"
         },
         {
-            "ref": "symfony/polyfill-uuid-1.43.0.0"
+            "ref": "symfony/process-8.2.0.0"
         },
         {
-            "ref": "symfony/process-8.1.10.0"
-        },
-        {
-            "ref": "symfony/routing-8.1.11.0",
+            "ref": "symfony/routing-8.2.0.0",
             "dependsOn": [
                 "symfony/deprecation-contracts-3.8.1.0"
             ]
@@ -5061,7 +5063,7 @@
             ]
         },
         {
-            "ref": "symfony/string-8.1.10.0",
+            "ref": "symfony/string-8.2.0.0",
             "dependsOn": [
                 "symfony/polyfill-ctype-1.37.0.0",
                 "symfony/polyfill-intl-grapheme-1.43.3.0",
@@ -5070,7 +5072,7 @@
             ]
         },
         {
-            "ref": "symfony/translation-8.1.11.0",
+            "ref": "symfony/translation-8.2.0.0",
             "dependsOn": [
                 "symfony/polyfill-mbstring-1.43.3.0",
                 "symfony/translation-contracts-3.8.1.0"
@@ -5080,13 +5082,10 @@
             "ref": "symfony/translation-contracts-3.8.1.0"
         },
         {
-            "ref": "symfony/uid-8.1.9.0",
-            "dependsOn": [
-                "symfony/polyfill-uuid-1.43.0.0"
-            ]
+            "ref": "symfony/uid-8.2.0.0"
         },
         {
-            "ref": "symfony/var-dumper-8.1.10.0",
+            "ref": "symfony/var-dumper-8.2.0.0",
             "dependsOn": [
                 "symfony/polyfill-mbstring-1.43.3.0"
             ]
@@ -5094,11 +5093,11 @@
         {
             "ref": "tijsverkoyen/css-to-inline-styles-2.4.0.0",
             "dependsOn": [
-                "symfony/css-selector-8.1.10.0"
+                "symfony/css-selector-8.2.0.0"
             ]
         },
         {
-            "ref": "vlucas/phpdotenv-5.8.0.0",
+            "ref": "vlucas/phpdotenv-5.8.1.0",
             "dependsOn": [
                 "graham-campbell/result-type-1.2.0.0",
                 "phpoption/phpoption-1.10.0.0",
@@ -5111,11 +5110,11 @@
             "ref": "voku/portable-ascii-2.1.1.0"
         },
         {
-            "ref": "astrana/trusted-attestation-server-1.0.17.0",
+            "ref": "astrana/trusted-attestation-server-1.0.18.0",
             "dependsOn": [
-                "firebase/php-jwt-7.2.1.0",
-                "laravel/framework-13.42.0.0",
-                "onelogin/php-saml-4.4.1.0",
+                "firebase/php-jwt-7.2.2.0",
+                "laravel/framework-13.45.0.0",
+                "onelogin/php-saml-4.6.0.0",
                 "deb/libicu76-76.1-4",
                 "deb/libpq5-17.11-0+deb13u1"
             ]
