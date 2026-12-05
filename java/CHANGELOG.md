@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html). [Versions and releases](../docs/versions.md) says what each
 number means and how the versions of the three implementations relate.
 
+## [1.0.12] - 2026-12-05
+
+### Changed
+
+- Spring Boot was updated from 4.1.2 to 4.2.0, with the libraries it manages. Among them, Spring Framework was updated
+  from 7.0.10 to 7.1.0, Spring Security from 7.1.2 to 7.2.0, Spring Data JPA from 4.1.2 to 4.2.0, Hibernate ORM from
+  7.4.13 to 7.4.15, and the MySQL driver from 9.7.0 to 26.10.0.
+
 ## [1.0.11] - 2026-11-18
 
 ### Changed
