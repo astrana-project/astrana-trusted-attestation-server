@@ -23,6 +23,9 @@ class ThirdPartyNoticesTest {
 
     private static final String NOTICES = "static/THIRD-PARTY-NOTICES.txt";
 
+    // Any version, so the tests keep passing when a dependency update moves a library's version.
+    private static final String VERSION = "\\d+(\\.\\d+)+";
+
     @Test
     void theNoticesOpenWithTheProjectsOwnCopyrightAndLicence() throws IOException {
         assertThat(notices()).contains(new Attribution().licenseNotice());
@@ -31,7 +34,7 @@ class ThirdPartyNoticesTest {
     @Test
     void theMySqlDriversLicenceIsReproducedInFullWithWhereToGetTheSource() throws IOException {
         assertThat(notices())
-                .contains("mysql-connector-j 9.7.0")
+                .containsPattern("mysql-connector-j " + VERSION + " ")
                 .contains("Licence: GPL-2.0-only WITH Universal-FOSS-exception-1.0")
                 .contains("GNU General Public License Version 2.0, June 1991")
                 .contains("The Universal FOSS Exception, Version 1.0")
@@ -44,11 +47,11 @@ class ThirdPartyNoticesTest {
         // notice names the first and reproduces it from the repository's own copy. ASM ships neither its licence
         // nor its copyright line, so both come from the repository.
         assertThat(notices())
-                .contains("logback-classic 1.5.38")
+                .containsPattern("logback-classic " + VERSION + " ")
                 .contains("Licence: EPL-2.0, chosen from EPL-2.0, LGPL-2.1-only")
                 .contains("Eclipse Public License - v 2.0")
-                .contains(
-                        "asm 9.7.1 (org.ow2.asm:asm)\nLicence: BSD-3-Clause\nCopyright (c) 2000-2011 INRIA, France Telecom")
+                .containsPattern("asm " + VERSION + " \\(org\\.ow2\\.asm:asm\\)\\n"
+                        + "Licence: BSD-3-Clause\\nCopyright \\(c\\) 2000-2011 INRIA, France Telecom")
                 .contains("Neither the name of the copyright holder");
     }
 
