@@ -3,7 +3,7 @@
   "specVersion": "1.7",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-10-27T07:08:28Z",
+    "timestamp": "2026-12-16T21:31:11Z",
     "tools": {
       "components": [
         {
@@ -26,9 +26,9 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "Astrana.TrustedAttestation@1.0.10",
+      "bom-ref": "Astrana.TrustedAttestation@1.0.11",
       "name": "Astrana.TrustedAttestation",
-      "version": "1.0.10"
+      "version": "1.0.11"
     }
   },
   "components": [
@@ -376,20 +376,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+      "bom-ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.Bcl.Cryptography",
-      "version": "10.0.2",
+      "version": "10.0.16",
       "description": "Provides support for some cryptographic primitives for .NET Framework and .NET Standard.",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ADB3FF92B45D5D7546D74432587D2B59AE7ED2A3F94686FC5590CA9E8F75D241E70DC987F577456C1B5D79D3B9A55565A40D72D8C5D6C77EB4CCB2CD2DCB49F9"
+          "content": "5063759FF00818EFD431826B74353F5808893118D250602D27E6B76E59ACFCF9306CF2C29F721F262B081A751BE68B4F9904C8BDF9934833E9245B54D0A35A8A"
         }
       ],
       "licenses": [
@@ -400,7 +400,7 @@
         }
       ],
       "copyright": "© Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+      "purl": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
       "externalReferences": [
         {
           "url": "https://dot.net/",
@@ -1808,9 +1808,10 @@
   ],
   "dependencies": [
     {
-      "ref": "Astrana.TrustedAttestation@1.0.10",
+      "ref": "Astrana.TrustedAttestation@1.0.11",
       "dependsOn": [
         "pkg:nuget/Microsoft.AspNetCore.Authentication.OpenIdConnect@10.0.14",
+        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
         "pkg:nuget/Microsoft.EntityFrameworkCore.SqlServer@10.0.14",
         "pkg:nuget/Microsoft.Identity.Client.NativeInterop@0.20.7",
         "pkg:nuget/MySql.EntityFrameworkCore@10.0.12",
@@ -1870,7 +1871,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+      "ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
       "dependsOn": []
     },
     {
@@ -1985,7 +1986,7 @@
     {
       "ref": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
       "dependsOn": [
-        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
         "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2"
       ]
     },

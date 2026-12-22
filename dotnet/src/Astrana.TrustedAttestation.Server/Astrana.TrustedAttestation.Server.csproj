@@ -44,6 +44,9 @@
     <PackageReference Include="MySql.EntityFrameworkCore" Version="10.0.12" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
     <PackageReference Include="Sustainsys.Saml2.AspNetCore2" Version="2.11.0" />
+    <!-- Referenced directly because Microsoft.IdentityModel.Tokens depends on version 10.0.2, which has
+         CVE-2026-128145, and NuGet's audit fails the restore on it. Remove it once the restore passes without it. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <!-- Referenced directly because the SQL Server driver asks for version 9.0.11, which has CVE-2026-84008 and
          CVE-2026-70162, and NuGet's audit fails the restore on it. The server runs ASP.NET Core's own copy of this
          library, so this reference adds no file to the build. Drop it once the driver asks for a fixed version. -->
