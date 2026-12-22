@@ -5,7 +5,7 @@
 # compiled natively for it rather than under emulation. The runtime identifier below picks the processor
 # the output is for.
 # The digest pins the exact base image, and Dependabot moves it when the tag gets a new image.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0@sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e AS build
 WORKDIR /src
 
 # The contract, schema and interface inputs are embedded or copied from ../../../shared at build time,
@@ -33,7 +33,7 @@ RUN dotnet publish dotnet/src/Astrana.TrustedAttestation.Server/Astrana.TrustedA
 # locale it supports, and the time zone data, which it needs to run the audit log clean-up at Audit:RunAt in server
 # time.
 # The digest pins the exact base image, and Dependabot moves it when the tag gets a new image.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:cae5b962bfb786606def03d250c6a645cc98839095c89e806e4bd8978a68115b
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:d423e62cc92855b5bfcd0ddde7d03d11731d5e689ec82f7e93a1756302a400a8
 WORKDIR /app
 COPY --from=build /app .
 # The third-party notices, served from the web root, also at a fixed path beside the application.
