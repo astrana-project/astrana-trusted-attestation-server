@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html). [Versions and releases](../docs/versions.md) says what each
 number means and how the versions of the three implementations relate.
 
+## [1.0.11] - 2026-12-22
+
+### Security
+
+- The Microsoft.Bcl.Cryptography library was updated from 10.0.2 to 10.0.16. The new version fixes CVE-2026-128145, a
+  denial of service vulnerability in .NET.
+
 ## [1.0.10] - 2026-10-27
 
 ### Changed
